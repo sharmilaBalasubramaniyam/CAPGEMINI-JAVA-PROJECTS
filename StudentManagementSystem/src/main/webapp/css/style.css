@@ -1,0 +1,404 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    min-height:100vh;
+    background:linear-gradient(135deg,#ffd6e8,#fce4ec,#f8bbd0);
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    padding:40px;
+}
+
+/* ===========================
+   Headings
+=========================== */
+
+h1{
+    color:#c2185b;
+    font-size:45px;
+    margin-bottom:10px;
+}
+
+h2{
+    color:#d81b60;
+    margin-bottom:20px;
+}
+
+h3{
+    color:#ad1457;
+    margin-bottom:15px;
+}
+
+/* ===========================
+   Forms
+=========================== */
+
+form{
+
+    width:450px;
+    background:rgba(255,255,255,.75);
+    backdrop-filter:blur(10px);
+    padding:30px;
+    border-radius:20px;
+    box-shadow:0 15px 30px rgba(0,0,0,.15);
+
+}
+
+label{
+
+    display:block;
+    margin-top:12px;
+    margin-bottom:6px;
+    font-weight:600;
+    color:#880e4f;
+
+}
+
+input,
+select{
+
+    width:100%;
+    padding:12px;
+    border:1px solid #f48fb1;
+    border-radius:10px;
+    font-size:15px;
+    outline:none;
+    margin-bottom:10px;
+    transition:.3s;
+
+}
+
+input:focus,
+select:focus{
+
+    border-color:#d81b60;
+    box-shadow:0 0 10px #f48fb1;
+
+}
+
+/* ===========================
+   Buttons
+=========================== */
+
+input[type=submit],
+button{
+
+    background:linear-gradient(45deg,#ec407a,#c2185b);
+    color:white;
+    border:none;
+    padding:12px;
+    border-radius:10px;
+    font-size:16px;
+    cursor:pointer;
+    transition:.3s;
+
+}
+
+input[type=submit]:hover,
+button:hover{
+
+    transform:translateY(-3px);
+    box-shadow:0 10px 20px rgba(216,27,96,.35);
+
+}
+
+/* ===========================
+   Links
+=========================== */
+
+a{
+
+    text-decoration:none;
+    color:#d81b60;
+    font-weight:bold;
+
+}
+
+a:hover{
+
+    color:#880e4f;
+
+}
+
+/* ===========================
+   Dashboard Menu
+=========================== */
+
+ul{
+
+    list-style:none;
+    width:350px;
+
+}
+
+ul li{
+
+    margin:15px 0;
+
+}
+
+ul li a{
+
+    display:block;
+    background:white;
+    padding:15px;
+    border-radius:12px;
+    text-align:center;
+    box-shadow:0 8px 20px rgba(0,0,0,.12);
+    transition:.3s;
+
+}
+
+ul li a:hover{
+
+    background:#ec407a;
+    color:white;
+    transform:translateX(8px);
+
+}
+
+/* ===========================
+   Tables
+=========================== */
+
+table{
+
+    width:900px;
+    border-collapse:collapse;
+    background:white;
+    border-radius:15px;
+    overflow:hidden;
+    box-shadow:0 10px 25px rgba(0,0,0,.15);
+    margin-top:20px;
+
+}
+
+th{
+
+    background:#d81b60;
+    color:white;
+    padding:15px;
+    border:1px solid white;
+    text-align:center;
+
+}
+
+td{
+
+    padding:15px;
+    border:1px solid #f8bbd0;
+    text-align:center;
+
+}
+
+tr:nth-child(even){
+
+    background:#fff5f8;
+
+}
+
+tr:hover{
+
+    background:#ffe4ef;
+
+}
+
+/* ===========================
+   Dashboard Statistics
+=========================== */
+
+.dashboard-card{
+
+    width:450px;
+    background:white;
+    padding:25px;
+    border-radius:20px;
+    box-shadow:0 15px 30px rgba(0,0,0,.15);
+    margin:25px;
+
+}
+
+.stats-table{
+
+    width:100%;
+
+}
+
+.stats-table td{
+
+    border:1px solid #f8bbd0;
+    padding:12px;
+
+}
+
+/* ===========================
+   Delete Confirmation Table
+=========================== */
+
+.delete-table{
+
+    width:700px;
+    margin:30px auto;
+    border-collapse:collapse;
+    background:white;
+    border-radius:15px;
+    overflow:hidden;
+    box-shadow:0 15px 30px rgba(0,0,0,.15);
+
+}
+
+.delete-table th{
+
+    width:230px;
+    background:#d81b60;
+    color:white;
+    padding:18px;
+    border:2px solid white;
+    font-size:18px;
+
+}
+
+.delete-table td{
+
+    background:white;
+    color:#333;
+    padding:18px;
+    border:2px solid #f8bbd0;
+    font-size:17px;
+
+}
+
+.delete-table tr:nth-child(even) td{
+
+    background:#fff5f8;
+
+}
+
+.delete-table tr:hover td{
+
+    background:#ffe4ef;
+
+}
+
+/* ===========================
+   Delete Button
+=========================== */
+
+.delete-btn{
+
+    width:220px;
+    background:#e53935 !important;
+    color:white;
+    padding:14px;
+    border:none;
+    border-radius:10px;
+    font-size:17px;
+    cursor:pointer;
+
+}
+
+.delete-btn:hover{
+
+    background:#c62828 !important;
+
+}
+
+/* ===========================
+   Cancel Button
+=========================== */
+
+.cancel-btn{
+
+    display:inline-block;
+    background:#616161;
+    color:white;
+    padding:12px 25px;
+    border-radius:10px;
+    margin-top:20px;
+
+}
+
+.cancel-btn:hover{
+
+    background:#424242;
+    color:white;
+
+}
+
+/* ===========================
+   Success & Error
+=========================== */
+
+.success{
+
+    color:#2e7d32;
+    font-size:22px;
+    font-weight:bold;
+
+}
+
+.error{
+
+    color:#c62828;
+    font-size:22px;
+    font-weight:bold;
+
+}
+
+/* ===========================
+   Horizontal Line
+=========================== */
+
+hr{
+
+    width:85%;
+    border:1px solid #f8bbd0;
+    margin:30px auto;
+
+}
+
+/* ===========================
+   Responsive
+=========================== */
+
+@media(max-width:900px){
+
+table,
+.delete-table{
+
+width:100%;
+
+}
+
+form{
+
+width:95%;
+
+}
+
+.dashboard-card{
+
+width:95%;
+
+}
+
+ul{
+
+width:95%;
+
+}
+
+h1{
+
+font-size:32px;
+
+}
+
+}

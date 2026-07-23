@@ -1,0 +1,3 @@
+101,Sharmila,21,Female,sharmila@gmail.com,9897867689,Full Stack Java,Erode,95.0
+102,Mohan,21,Male,mohanaprasath@gmail.com,987836590364,Python,Chennai,96.0
+346,mola,56,female,mola@gmail.com,9876543210,java,erode,99.0
